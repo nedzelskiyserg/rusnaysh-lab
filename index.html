@@ -313,6 +313,23 @@ dialog button{margin-top:28px}
 @keyframes picture{from{opacity:.55}to{opacity:1}}
 .stage img:not([hidden]){animation:picture .18s var(--ease)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media(min-width:720px) and (max-width:820px){
+ .wrap{--margin:32px}
+ .hero{grid-template-columns:1fr 1fr;gap:12px;min-height:clamp(512px,calc(100svh - var(--height)),740px);padding-block:44px}
+ h1{font-size:7.3vw}
+ .intro{padding-bottom:20px}
+ .intro .lead{font-size:17px}
+ .intro .actions{gap:16px}
+ .intro .cta,.intro .textlink{font-size:15px;gap:8px}
+ .stage{height:clamp(312px,49vw,396px)}
+ .gallery-controls{gap:8px}
+ .duo,.where{grid-template-columns:1fr 1fr;gap:32px}
+ .feature-photo,.app-photo{order:0}
+ .feature-photo img,.app-photo img{width:75%}
+ .crew h2 br{display:none}
+ .quote figure{max-width:600px}
+ body:has(.notice.initial:not([hidden])) .hero{min-height:clamp(496px,calc(100svh - var(--height) - 112px),692px)}
+}
 
 </style>
 
