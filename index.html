@@ -1,0 +1,169 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>RUSNAYSH • Мир идеального звука</title><link rel="icon" href="earphones-4.png" type="image/png"><style>*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:80px}
+body{margin:0;color:#141413;font:17px/1.48 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+h1,h2,p{margin:0}
+a,button{font:inherit;color:inherit;cursor:pointer}
+a{ text-underline-offset:4px }
+button{border:none;background:none;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid #ec7665;outline-offset:5px}
+img{max-width:100%;height:auto;display:block;margin:auto}
+.container{width:min(86%,1160px);margin:auto}
+#navbar{position:sticky;top:0;z-index:5;background:#101011;color:#faf9f7;border-bottom:1px solid #ffffff24}
+.navbar,.navbar-links,footer .container{display:flex;align-items:center;justify-content:space-between}
+.navbar{height:80px}
+.navbar-brand{font-weight:850;font-size:23px;letter-spacing:-.05em}
+.navbar a{text-decoration:none}
+.navbar-links{gap:clamp(20px,3vw,48px);font-size:15px}
+.navbar-links a:hover,.navbar-links a:focus-visible{color:#ffa391}
+.app-link{border:1px solid #ffffff55;border-radius:32px;padding:10px 20px}
+.toggle-btn{display:none}
+section{padding:clamp(66px,8vw,130px) 0}
+#banner,#health,#app{color:white;background:#101011}
+#banner{padding:0}
+#banner .row{min-height:clamp(570px,calc(93svh - 80px),880px);padding:56px 0}
+.row{display:grid;align-items:center;gap:6%}
+#banner .row,#app .row{grid-template-columns:1.16fr 1fr}
+#features .row{grid-template-columns:1fr 1.16fr}
+#banner .edition{font-weight:570;letter-spacing:.1em;color:#ff8979;font-size:14px;text-transform:uppercase;margin-bottom:22px}
+h1{font-size:clamp(60px,6.65vw,100px);line-height:.98;letter-spacing:-.065em;max-width:9em;text-wrap:balance}
+h2{font-size:clamp(37px,4.2vw,66px);letter-spacing:-.046em;line-height:1.04;font-weight:650;text-wrap:balance}
+.banner-content>p:last-of-type,.app-content p{margin:26px 0 32px;color:#c3c1c2;max-width:460px;font-size:clamp(17px,1.35vw,22px)}
+.banner-img{width:min(100%,500px)}
+.btn-buy{font-size:18px;font-weight:600;background:#df362e;color:white;border-radius:40px;padding:16px 31px;transition:background .16s}
+.btn-buy:hover{background:#b92921}
+.features-content h2{margin:14px 0 28px}
+.feature{border-top:1px solid #ddd;padding:16px 0;font-size:21px;font-weight:650}
+.feature p{font-size:17px;color:#58595a;font-weight:400;margin-top:3px}
+#team{background:#f4f3f1}
+#team .row,#health .row{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:15px 34px}
+.row>p,.row>h2{grid-column:1/-1}
+.row>h2{margin-bottom:26px}
+.card-body p+p{margin-top:12px}
+.card-body p:nth-child(2){color:#9e2822!important}
+#health .card-body p:nth-child(2){color:#ccc!important}
+#health img{max-width:min(100%,680px);margin-bottom:-6%}
+#testimonials .row{display:block;text-align:center}
+#testimonials h2{margin:15px 0 38px}
+.testimonial-card{max-width:770px;margin:auto}
+.testimonial-card p:first-child{color:#535355!important;font-size:21px}
+#app img{width:min(75%,325px)}
+#map h2{margin-bottom:24px}
+#map a{display:inline-block;margin-top:20px;color:#a02720}
+footer{padding:28px 0;background:#101011;color:#f8f8f8;font-size:14px}
+footer .container{gap:18px;flex-wrap:wrap}
+footer button{text-decoration:underline;text-underline-offset:4px}
+dialog{max-width:min(92%,460px);color:#171717;border:0;border-radius:22px;padding:34px}
+dialog::backdrop{background:#0b0b0cb3}
+dialog h2{font-size:32px;margin-bottom:18px}
+dialog button{margin-top:24px}
+.notice{position:fixed;inset:auto 12px 12px;z-index:10;max-width:940px;margin:auto;color:#121212;background:#fffcf8;box-shadow:0 12px 45px #0004;border:1px solid #ddd;border-radius:18px;padding:18px 22px;font-size:15px}
+.notice:not([hidden]){display:flex;gap:16px;align-items:center}
+.notice>div{display:flex;gap:8px;flex-shrink:0}
+.notice button{padding:10px 17px;border-radius:40px;border:1px solid #aaa}
+#accept{background:#181818;color:white;border-color:#181818}
+@media(max-width:980px){
+ .navbar{height:66px}
+ .toggle-btn{display:block}
+ .navbar-links{display:none}
+ .navbar-links.open{display:flex;flex-direction:column;align-items:flex-start;position:absolute;top:65px;left:0;right:0;padding:24px 7% 36px;background:#101011}
+ #team .row,#health .row{grid-template-columns:1fr;gap:22px}
+ #team .card-body,#health .card-body{border-top:1px solid #8886;padding-top:20px}
+}
+@media(max-width:760px){
+ #banner .row,#features .row,#app .row{grid-template-columns:1fr;gap:32px}
+ #banner .row{padding:44px 0 32px;min-height:0}
+ #banner .edition{font-size:12px;margin-bottom:14px}
+ .banner-content>p:last-of-type{margin:18px 0 23px}
+ h1{font-size:clamp(42px,12.7vw,68px)}
+ .banner-img{width:min(76%,320px)}
+ #features img,#app img{max-width:55%}
+ #features .col-md-6:first-child{order:2}
+ .notice:not([hidden]){display:block;font-size:14px;padding:15px}
+ .notice>div{margin-top:12px}
+ .notice button{flex:1;padding:8px 10px}
+ .btn-buy{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body><header id="navbar"><nav class="navbar container" aria-label="Разделы сайта"><a class="navbar-brand" href="#banner">RUSNAYSH</a><button type="button" class="toggle-btn" aria-controls="sections" aria-expanded="false">Меню</button><div class="navbar-links" id="sections"><a href="#features">Особенности</a><a href="#team">Команда</a><a href="#testimonials">Отзывы</a><a href="#map">Где купить</a><a class="app-link" href="#app">Скачать приложение</a></div></nav></header><main><section id="banner" class="section"><div class="container"><div class="row"><div class="col-md-7"><div class="banner-content"><p class="edition">Беспроводные наушники</p><h1 class="display-1" style="font-weight: bold;">Мир идеального звука</h1><p>До 30 часов музыки без подзарядки. Адаптивное шумоподавление приглушает гул города, пока вы слушаете любимые треки.</p><button type="button" class="btn-buy" data-goal="buy_click">Приобрести сейчас</button></div></div><div class="col-md-5"><img src="earphones-4.png"
+ class="img-fluid banner-img" alt="Полноразмерные наушники в коралловом цвете"></div></div></div></section><section id="features"><div class="container"><div class="row"><div class="col-md-6"><img src="earphones-2.png" class="img-fluid"
+ alt=""></div><div class="col-md-6"><div class="features-content"><p class="display-6" style="color: #504f4f;">Особенности наших наушников</p><h2 class="display-5 " style="font-weight: bold;">Всё, что вам нужно</h2><div class="feature">
+ Безупречное качество звука
+ <p>Чистый и объёмный звук для любимой музыки</p></div><div class="feature">
+ До 30 часов работы
+ <p>Одного заряда хватит на долгую поездку</p></div><div class="feature">
+ Быстрая настройка
+ <p>Легкое подключение по Bluetooth и другие удобства</p></div></div></div></div></div></section><section id="team"><div class="container"><div class="row"><p style="color: #949393; font-weight: bold;">Наша команда</p><h2 class="display-6" style="font-weight: bold;">Познакомьтесь с нашей командой</h2><div class="col-md-4"><div class="card"><div class="card-body"><p style="font-weight: 500;font-size: 1.5rem;">Александра Иванова</p><p style="color: #b4b4b4;">Главный инженер</p><p>Эксперт в области аудиотехнологий с более чем 15-летним опытом.</p></div></div></div><div class="col-md-4"><div class="card"><div class="card-body"><p style="font-weight: 500;font-size: 1.5rem;">Алексей Смирнов</p><p style="color: #b4b4b4;">Генеральный директор</p><p>Отвечает за развитие линейки беспроводных наушников.</p></div></div></div><div class="col-md-4"><div class="card"><div class="card-body"><p style="font-weight: 500;font-size: 1.5rem;">Ольга Кузнецова</p><p style="color: #b4b4b4;">Ведущий разработчик ПО</p><p>Разрабатывает и поддерживает наше мобильное приложение, которое позволяет пользователям настраивать наушники.</p></div></div></div></div></div></section><section id="health"><div class="container"><div class="row"><p>Технологии</p><h2 class="display-6" style="font-weight: bold;">Настройки звука</h2><div class="col-md-4"><div class="health-card"><div class="card-body"><p style="font-weight: 500;font-size: 1.5rem;">Адаптивное шумоподавление</p><p>Наши наушники автоматически подстраиваются под окружающую обстановку, чтобы вы могли наслаждаться чистым звуком.</p></div></div></div><div class="col-md-4"><div class="health-card"><div class="card-body"><p style="font-weight: 500;font-size: 1.5rem;">Беспроводная синхронизация</p><p>Синхронизируйтесь с устройствами через Wi-Fi или Bluetooth и мгновенно получайте обновления программного обеспечения.</p></div></div></div><div class="col-md-4"><div class="health-card"><div class="card-body"><p style="font-weight: 500;font-size: 1.5rem;">Анализ окружающего звука</p><p>Функция интеллектуального анализа звука оптимизирует настройки под ваш стиль прослушивания, обеспечивая лучшее звучание.</p></div></div></div></div><img src="earphones-3.png"
+ class="img-fluid" alt=""></div></section><section id="testimonials"><div class="container"><div class="row"><p style="color: #504f4f;">Отзывы</p><h2 class="display-6" style="font-weight: 700;">Мнение слушателя</h2><div class="col-md-12"><div class="testimonial-card"><div class="card-body"><p style="color: #a8a8a8;">Эти наушники стали настоящим открытием! Звук невероятно чистый и детализированный, даже в шумных местах благодаря отличному шумоподавлению. Они лёгкие и удобно сидят даже после нескольких часов в дороге.</p><p style="font-weight: 500;font-size: 1.5rem;">Анастасия Скуратова</p><p style="color: red;">Пользователь</p></div></div></div></div></div></section><section id="app"><div class="container"><div class="row"><div class="col-md-7"><div class="app-content"><h2 class="display-2" style="font-weight: bold;">Скачайте приложение</h2><p>Настройте ваши наушники под себя, получайте обновления и улучшайте впечатления от прослушивания.</p><button type="button" class="btn-buy" data-goal="download_click">Скачать</button></div></div><div class="col-md-5"><img src="earphones-1.png" class="img-fluid" alt=""></div></div></div></section><section id="map"><div class="container"><h2>Где купить</h2><p>Это учебная страница. Заказы и оплату здесь не принимают.</p><p>В качестве примера на карте указан РТУ МИРЭА.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=РТУ+МИРЭА+Москва" rel="noopener noreferrer" target="_blank">Открыть карту</a></div></section></main><footer id="footer"><div class="container"><span>RUSNAYSH. Учебный проект РТУ МИРЭА</span><button id="privacy" type="button" hidden>Настройки аналитики</button></div></footer><dialog id="demo" aria-labelledby="demo-title"><h2 id="demo-title">Учебная версия</h2><p id="demo-text"></p><form method="dialog"><button class="btn-buy">Понятно</button></form></dialog><aside class="notice" id="notice" aria-label="Согласие на аналитику" hidden><p>Разрешить Яндекс Метрике использовать cookie для учёта просмотров и кликов на этом учебном сайте?
+ <a href="https://yandex.ru/legal/confidential/ru/" target="_blank" rel="noopener noreferrer">Политика Яндекса</a></p><div><button id="decline" type="button">Отклонить</button><button id="accept" type="button">Разрешить</button></div></aside><script>'use strict';
+
+const counterId = 115142601;
+const menu = document.getElementById('sections');
+const toggle = document.querySelector('.toggle-btn');
+const notice = document.getElementById('notice');
+const privacy = document.getElementById('privacy');
+const demo = document.getElementById('demo');
+const messages = {
+  buy_click: 'Это демонстрация кнопки покупки. Заказ не оформлен, оплата не требуется.',
+  download_click: 'Приложение представлено в учебных целях. Загрузка файла не предусмотрена.'
+};
+const preference = 'rusnaysh.metrics.v1';
+let enabled = false;
+
+function switchMenu(open) {
+  toggle.setAttribute('aria-expanded', String(open));
+  menu.classList.toggle('open', open);
+}
+toggle.addEventListener('click', () => switchMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', () => switchMenu(false));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && menu.classList.contains('open')) {
+    switchMenu(false);
+    toggle.focus();
+  }
+});
+
+
+function enableCounter() {
+  if (enabled || !counterId) return;
+  window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + counterId;
+  script.onerror = () => { enabled = false; };
+  document.head.appendChild(script);
+  enabled = true;
+  window.ym(counterId, 'init', {
+    ssr: true, referrer: document.referrer, url: location.href,
+    clickmap: false, trackLinks: false, accurateTrackBounce: true, webvisor: false
+  });
+}
+function setConsent(allowed) {
+  try { localStorage.setItem(preference, allowed ? 'yes' : 'no'); } catch {}
+  notice.hidden = true;
+  if (allowed) enableCounter();
+  else if (enabled) {
+    enabled = false;
+    window.ym(counterId, 'destruct');
+    location.reload();
+  }
+}
+if (counterId && location.hostname === 'nedzelskiyserg.github.io' && location.pathname.startsWith('/rusnaysh-lab/')) {
+  let decision;
+  try { decision = localStorage.getItem(preference); } catch {}
+  privacy.hidden = false;
+  privacy.addEventListener('click', () => { notice.hidden = false; document.getElementById('decline').focus(); });
+  document.getElementById('accept').addEventListener('click', () => setConsent(true));
+  document.getElementById('decline').addEventListener('click', () => setConsent(false));
+  if (decision === 'yes') enableCounter();
+  else if (decision !== 'no') notice.hidden = false;
+}
+document.querySelectorAll('button[data-goal]').forEach(button => {
+  button.addEventListener('click', () => {
+    const goal = button.dataset.goal;
+    document.getElementById('demo-text').textContent = messages[goal];
+    demo.showModal();
+    if (enabled) window.ym(counterId, 'reachGoal', goal);
+  });
+});
+</script></body></html>
